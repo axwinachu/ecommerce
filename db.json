@@ -1,0 +1,739 @@
+{
+  "AllOrders": [
+    {
+      "id": "1758099371359",
+      "userId": "2",
+      "items": [
+        {
+          "id": "104",
+          "name": "Formal white Shirt",
+          "category": "Trousers",
+          "price": 1699,
+          "image": "http://localhost:5173/public/casual-8.jpg",
+          "description": "Elegant black trousers suitable for office and events.",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 1699,
+      "date": "17/9/2025, 2:26:11 pm"
+    },
+    {
+      "id": "1758173153986",
+      "userId": "2",
+      "items": [
+        {
+          "id": "106",
+          "name": "Denim Shirt",
+          "category": "Shirts",
+          "price": 1299,
+          "image": "http://localhost:5173/public/denim-2.jpg",
+          "description": "Trendy checked shirt made of soft cotton fabric.",
+          "status": true,
+          "quantity": 2
+        },
+        {
+          "id": "102",
+          "name": "Slim Fit Denim Jeans",
+          "category": "Jeans",
+          "price": "999",
+          "image": "http://localhost:5173/public/casual-2.jpg",
+          "description": "Stylish slim fit denim jeans for a modern look.",
+          "status": true,
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 3597,
+      "date": "18/9/2025, 10:55:53 am"
+    },
+    {
+      "id": "1758174585687",
+      "userId": "2",
+      "items": [
+        {
+          "id": "103",
+          "name": "Casual Polo T-Shirt",
+          "category": "T-Shirts",
+          "price": 899,
+          "image": "http://localhost:5173/public/casual-6.jpg",
+          "description": "Comfortable cotton polo t-shirt available in multiple colors.",
+          "status": true,
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 899,
+      "date": "18/9/2025, 11:19:45 am"
+    },
+    {
+      "id": "1759054743950",
+      "userId": "2",
+      "items": [
+        {
+          "id": "102",
+          "name": "Slim Fit Denim Jeans",
+          "category": "Jeans",
+          "price": "999",
+          "image": "http://localhost:5173/public/casual-2.jpg",
+          "description": "Stylish slim fit denim jeans for a modern look.",
+          "status": true,
+          "quantity": 3
+        },
+        {
+          "id": "202",
+          "name": "Slim Fit Jeans",
+          "category": "Jeans",
+          "originalPrice": 2299,
+          "offerPrice": 1599,
+          "price": 1599,
+          "discount": "30%",
+          "image": "http://localhost:5173/public/pant-3.jpg",
+          "description": "Trendy slim fit jeans with stretchable denim for comfort.",
+          "status": true,
+          "quantity": 1
+        },
+        {
+          "id": "105",
+          "name": "Men’s Bomber Jacket",
+          "category": "Jackets",
+          "price": 2999,
+          "image": "http://localhost:5173/public/caual-4.jpg",
+          "description": "Lightweight and stylish bomber jacket for casual outings.",
+          "status": true,
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 7595,
+      "date": "28/9/2025, 3:49:03 pm"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "AdminUser",
+      "email": "admin@gmail.com",
+      "password": "123",
+      "status": "active",
+      "role": "admin",
+      "cart": [],
+      "orders": [
+        {
+          "id": "1757997603029",
+          "items": [
+            {
+              "id": "101",
+              "name": "Classic checked Shirt",
+              "category": "Shirts",
+              "price": "999",
+              "image": "http://localhost:5173/public/casual-1.jpg",
+              "description": "Premium cotton white shirt perfect for office and casual wear.",
+              "edit": {
+                "id": "101",
+                "name": "Classic checked Shirt",
+                "category": "Shirts",
+                "price": "99",
+                "image": "http://localhost:5173/public/casual-1.jpg",
+                "description": "Premium cotton white shirt perfect for office and casual wear."
+              },
+              "quantity": 4
+            }
+          ],
+          "totalPrice": 3996,
+          "date": "16/9/2025, 10:10:03 am"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "username": "aswin",
+      "email": "ceaswin146@gmail.com",
+      "password": "1234",
+      "status": "active",
+      "role": "user",
+      "wishlist": [],
+      "cart": [
+        {
+          "productId": "101",
+          "quantity": 1
+        }
+      ],
+      "orders": [
+        {
+          "id": "1757826531961",
+          "items": [
+            {
+              "id": "101",
+              "name": "Classic checked Shirt",
+              "category": "Shirts",
+              "price": 1499,
+              "image": "http://localhost:5173/public/casual-1.jpg",
+              "description": "Premium cotton white shirt perfect for office and casual wear.",
+              "quantity": 1
+            }
+          ],
+          "totalPrice": 1499,
+          "date": "14/9/2025, 10:38:51 am"
+        },
+        {
+          "id": "1757998568046",
+          "items": [
+            {
+              "id": "101",
+              "name": "Classic checked Shirt",
+              "category": "Shirts",
+              "price": "999",
+              "image": "http://localhost:5173/public/casual-1.jpg",
+              "description": "Premium cotton white shirt perfect for office and casual wear.",
+              "edit": {
+                "id": "101",
+                "name": "Classic checked Shirt",
+                "category": "Shirts",
+                "price": "99",
+                "image": "http://localhost:5173/public/casual-1.jpg",
+                "description": "Premium cotton white shirt perfect for office and casual wear."
+              },
+              "quantity": 1
+            },
+            {
+              "id": "102",
+              "name": "Slim Fit Denim Jeans",
+              "category": "Jeans",
+              "price": "999",
+              "image": "http://localhost:5173/public/casual-2.jpg",
+              "description": "Stylish slim fit denim jeans for a modern look.",
+              "quantity": 1
+            }
+          ],
+          "totalPrice": 1998,
+          "date": "16/9/2025, 10:26:08 am"
+        },
+        {
+          "id": "1758003129203",
+          "items": [
+            {
+              "id": "102",
+              "name": "Slim Fit Denim Jeans",
+              "category": "Jeans",
+              "price": "999",
+              "image": "http://localhost:5173/public/casual-2.jpg",
+              "description": "Stylish slim fit denim jeans for a modern look.",
+              "quantity": 1
+            }
+          ],
+          "totalPrice": 999,
+          "date": "16/9/2025, 11:42:09 am"
+        },
+        {
+          "id": "1758094356063",
+          "items": [
+            {
+              "id": "104",
+              "name": "Formal white Shirt",
+              "category": "Trousers",
+              "price": 1699,
+              "image": "http://localhost:5173/public/casual-8.jpg",
+              "description": "Elegant black trousers suitable for office and events.",
+              "quantity": 2
+            },
+            {
+              "id": "203",
+              "name": "Round Neck T-Shirt",
+              "category": "T-Shirts",
+              "originalPrice": 999,
+              "offerPrice": 599,
+              "price": 599,
+              "discount": "40%",
+              "image": "http://localhost:5173/public/t-shirt.jpg",
+              "description": "Classic round neck cotton t-shirt available in multiple colors.",
+              "quantity": 1
+            }
+          ],
+          "totalPrice": 3997,
+          "date": "17/9/2025, 1:02:36 pm"
+        },
+        {
+          "id": "1758099371359",
+          "items": [
+            {
+              "id": "104",
+              "name": "Formal white Shirt",
+              "category": "Trousers",
+              "price": 1699,
+              "image": "http://localhost:5173/public/casual-8.jpg",
+              "description": "Elegant black trousers suitable for office and events.",
+              "quantity": 1
+            }
+          ],
+          "totalPrice": 1699,
+          "date": "17/9/2025, 2:26:11 pm"
+        },
+        {
+          "id": "1758173153986",
+          "items": [
+            {
+              "id": "106",
+              "name": "Denim Shirt",
+              "category": "Shirts",
+              "price": 1299,
+              "image": "http://localhost:5173/public/denim-2.jpg",
+              "description": "Trendy checked shirt made of soft cotton fabric.",
+              "status": true,
+              "quantity": 2
+            },
+            {
+              "id": "102",
+              "name": "Slim Fit Denim Jeans",
+              "category": "Jeans",
+              "price": "999",
+              "image": "http://localhost:5173/public/casual-2.jpg",
+              "description": "Stylish slim fit denim jeans for a modern look.",
+              "status": true,
+              "quantity": 1
+            }
+          ],
+          "totalPrice": 3597,
+          "date": "18/9/2025, 10:55:53 am"
+        },
+        {
+          "id": "1758174585687",
+          "items": [
+            {
+              "id": "103",
+              "name": "Casual Polo T-Shirt",
+              "category": "T-Shirts",
+              "price": 899,
+              "image": "http://localhost:5173/public/casual-6.jpg",
+              "description": "Comfortable cotton polo t-shirt available in multiple colors.",
+              "status": true,
+              "quantity": 1
+            }
+          ],
+          "totalPrice": 899,
+          "date": "18/9/2025, 11:19:45 am"
+        },
+        {
+          "id": "1759054743950",
+          "items": [
+            {
+              "id": "102",
+              "name": "Slim Fit Denim Jeans",
+              "category": "Jeans",
+              "price": "999",
+              "image": "http://localhost:5173/public/casual-2.jpg",
+              "description": "Stylish slim fit denim jeans for a modern look.",
+              "status": true,
+              "quantity": 3
+            },
+            {
+              "id": "202",
+              "name": "Slim Fit Jeans",
+              "category": "Jeans",
+              "originalPrice": 2299,
+              "offerPrice": 1599,
+              "price": 1599,
+              "discount": "30%",
+              "image": "http://localhost:5173/public/pant-3.jpg",
+              "description": "Trendy slim fit jeans with stretchable denim for comfort.",
+              "status": true,
+              "quantity": 1
+            },
+            {
+              "id": "105",
+              "name": "Men’s Bomber Jacket",
+              "category": "Jackets",
+              "price": 2999,
+              "image": "http://localhost:5173/public/caual-4.jpg",
+              "description": "Lightweight and stylish bomber jacket for casual outings.",
+              "status": true,
+              "quantity": 1
+            }
+          ],
+          "totalPrice": 7595,
+          "date": "28/9/2025, 3:49:03 pm"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "username": "abhi",
+      "email": "abhi123@example.com",
+      "password": "1234",
+      "status": "block",
+      "role": "user",
+      "wishlist": [],
+      "cart": [
+        {
+          "productId": "101",
+          "quantity": 3
+        }
+      ],
+      "orders": []
+    },
+    {
+      "id": "4ff0",
+      "username": "abhi",
+      "email": "abhi123@gmail.com",
+      "password": "1234",
+      "status": "block",
+      "role": "user",
+      "wishlist": [],
+      "cart": [],
+      "orders": [
+        {
+          "id": "1757689887832",
+          "items": [
+            {
+              "id": "101",
+              "name": "Classic checked Shirt",
+              "category": "Shirts",
+              "price": 1499,
+              "image": "http://localhost:5173/public/casual-1.jpg",
+              "description": "Premium cotton white shirt perfect for office and casual wear.",
+              "quantity": 1
+            }
+          ],
+          "totalPrice": 1499,
+          "date": "12/9/2025, 8:41:27 pm"
+        }
+      ]
+    },
+    {
+      "id": "bf85",
+      "username": "ashin",
+      "email": "ashinkppyd@gmail.com",
+      "password": "1234",
+      "status": "active",
+      "role": "user",
+      "wishlist": [],
+      "cart": [
+        {
+          "productId": "103",
+          "quantity": 1
+        }
+      ],
+      "orders": [
+        {
+          "id": "1757826590672",
+          "items": [
+            {
+              "id": "101",
+              "name": "Classic checked Shirt",
+              "category": "Shirts",
+              "price": 1499,
+              "image": "http://localhost:5173/public/casual-1.jpg",
+              "description": "Premium cotton white shirt perfect for office and casual wear.",
+              "quantity": 1
+            }
+          ],
+          "totalPrice": 1499,
+          "date": "14/9/2025, 10:39:50 am"
+        }
+      ]
+    },
+    {
+      "id": "27f7",
+      "username": "ceaswin146@gmail.com",
+      "email": "ceaswin146@gmail.com",
+      "password": "1234",
+      "status": "active",
+      "role": "user",
+      "wishlist": [],
+      "cart": [],
+      "orders": []
+    }
+  ],
+  "newarrivals": [
+    {
+      "id": "101",
+      "name": "Classic checked Shirt",
+      "category": "Shirts",
+      "price": 1499,
+      "image": "http://localhost:5173/public/casual-1.jpg",
+      "description": "Premium cotton white shirt perfect for office and casual wear."
+    },
+    {
+      "id": "102",
+      "name": "Slim Fit Denim Jeans",
+      "category": "Jeans",
+      "price": 1999,
+      "image": "http://localhost:5173/public/casual-2.jpg",
+      "description": "Stylish slim fit denim jeans for a modern look."
+    },
+    {
+      "id": "103",
+      "name": "Casual Polo T-Shirt",
+      "category": "T-Shirts",
+      "price": 899,
+      "image": "http://localhost:5173/public/casual-6.jpg",
+      "description": "Comfortable cotton polo t-shirt available in multiple colors."
+    },
+    {
+      "id": "104",
+      "name": "Formal white Shirt",
+      "category": "Trousers",
+      "price": 1699,
+      "image": "http://localhost:5173/public/casual-8.jpg",
+      "description": "Elegant black trousers suitable for office and events."
+    },
+    {
+      "id": "105",
+      "name": "Men’s Bomber Jacket",
+      "category": "Jackets",
+      "price": 2999,
+      "image": "http://localhost:5173/public/caual-4.jpg",
+      "description": "Lightweight and stylish bomber jacket for casual outings."
+    },
+    {
+      "id": "106",
+      "name": "Denim Shirt",
+      "category": "Shirts",
+      "price": 1299,
+      "image": "http://localhost:5173/public/denim-2.jpg",
+      "description": "Trendy checked shirt made of soft cotton fabric."
+    },
+    {
+      "id": "107",
+      "name": "Slim Fit Chinos",
+      "category": "Trousers",
+      "price": 1799,
+      "image": "http://localhost:5173/public/denim-3.jpg",
+      "description": "Comfortable slim fit chinos for everyday wear."
+    }
+  ],
+  "offers": [
+    {
+      "id": "201",
+      "name": "Casual Cotton Shirt",
+      "category": "Shirts",
+      "originalPrice": 1599,
+      "offerPrice": 999,
+      "discount": "38%",
+      "image": "http://localhost:5173/public/denim.jpg",
+      "description": "Soft cotton casual shirt with breathable fabric, perfect for summer."
+    },
+    {
+      "id": "202",
+      "name": "Slim Fit Jeans",
+      "category": "Jeans",
+      "originalPrice": 2299,
+      "offerPrice": 1599,
+      "discount": "30%",
+      "image": "http://localhost:5173/public/pant-3.jpg",
+      "description": "Trendy slim fit jeans with stretchable denim for comfort."
+    },
+    {
+      "id": "203",
+      "name": "Round Neck T-Shirt",
+      "category": "T-Shirts",
+      "originalPrice": 999,
+      "offerPrice": 599,
+      "discount": "40%",
+      "image": "http://localhost:5173/public/t-shirt.jpg",
+      "description": "Classic round neck cotton t-shirt available in multiple colors."
+    },
+    {
+      "id": "204",
+      "name": "Formal T-shire Trousers",
+      "category": "T-Shirts",
+      "originalPrice": 1999,
+      "offerPrice": 1399,
+      "discount": "30%",
+      "image": "http://localhost:5173/public/pant-5.jpg",
+      "description": "Elegant formal trousers with perfect tailoring for office wear."
+    },
+    {
+      "id": "205",
+      "name": "Men’s classic pants",
+      "category": "Accessories",
+      "originalPrice": 1499,
+      "offerPrice": 899,
+      "discount": "40%",
+      "image": "http://localhost:5173/public/pant-6.jpg",
+      "description": "Genuine leather wallet with multiple compartments."
+    },
+    {
+      "id": "206",
+      "name": "Formal Pants",
+      "category": "Trousers",
+      "originalPrice": 1799,
+      "offerPrice": 1199,
+      "discount": "33%",
+      "image": "http://localhost:5173/public/pant-7.jpg",
+      "description": "Warm checked flannel shirt, ideal for casual outings."
+    },
+    {
+      "id": "207",
+      "name": "Bomber Jacket",
+      "category": "Trousers",
+      "originalPrice": 3499,
+      "offerPrice": 2499,
+      "discount": "29%",
+      "image": "http://localhost:5173/public/pant-8.jpg",
+      "description": "Trendy bomber jacket with lightweight fabric."
+    }
+  ],
+  "allproduct": [
+    {
+      "id": "101",
+      "name": "Classic checked Shirt",
+      "category": "Shirts",
+      "price": "1",
+      "image": "http://localhost:5173/public/casual-1.jpg",
+      "description": "Premium cotton white shirt perfect for office and casual wear.",
+      "status": true
+    },
+    {
+      "id": "102",
+      "name": "Slim Fit Denim Jeans",
+      "category": "Jeans",
+      "price": "999",
+      "image": "http://localhost:5173/public/casual-2.jpg",
+      "description": "Stylish slim fit denim jeans for a modern look.",
+      "status": true
+    },
+    {
+      "id": "103",
+      "name": "Casual Polo T-Shirt",
+      "category": "T-Shirts",
+      "price": 899,
+      "image": "http://localhost:5173/public/casual-6.jpg",
+      "description": "Comfortable cotton polo t-shirt available in multiple colors.",
+      "status": true
+    },
+    {
+      "id": "104",
+      "name": "Formal white Shirt",
+      "category": "Trousers",
+      "price": 1699,
+      "image": "http://localhost:5173/public/casual-8.jpg",
+      "description": "Elegant black trousers suitable for office and events.",
+      "status": true
+    },
+    {
+      "id": "105",
+      "name": "Men’s Bomber Jacket",
+      "category": "Jackets",
+      "price": 2999,
+      "image": "http://localhost:5173/public/caual-4.jpg",
+      "description": "Lightweight and stylish bomber jacket for casual outings.",
+      "status": true
+    },
+    {
+      "id": "106",
+      "name": "Denim Shirt",
+      "category": "Shirts",
+      "price": 1299,
+      "image": "http://localhost:5173/public/denim-2.jpg",
+      "description": "Trendy checked shirt made of soft cotton fabric.",
+      "status": true
+    },
+    {
+      "id": "107",
+      "name": "Slim Fit Chinos",
+      "category": "Trousers",
+      "price": 1799,
+      "image": "http://localhost:5173/public/denim-3.jpg",
+      "description": "Comfortable slim fit chinos for everyday wear.",
+      "status": true
+    },
+    {
+      "id": "201",
+      "name": "Casual Cotton Shirt",
+      "category": "Shirts",
+      "originalPrice": 1599,
+      "offerPrice": 999,
+      "price": 999,
+      "discount": "38%",
+      "image": "http://localhost:5173/public/denim.jpg",
+      "description": "Soft cotton casual shirt with breathable fabric, perfect for summer.",
+      "status": true
+    },
+    {
+      "id": "202",
+      "name": "Slim Fit Jeans",
+      "category": "Jeans",
+      "originalPrice": 2299,
+      "offerPrice": 1599,
+      "price": 1599,
+      "discount": "30%",
+      "image": "http://localhost:5173/public/pant-3.jpg",
+      "description": "Trendy slim fit jeans with stretchable denim for comfort.",
+      "status": true
+    },
+    {
+      "id": "203",
+      "name": "Round Neck T-Shirt",
+      "category": "T-Shirts",
+      "originalPrice": 999,
+      "offerPrice": 599,
+      "price": 599,
+      "discount": "40%",
+      "image": "http://localhost:5173/public/t-shirt.jpg",
+      "description": "Classic round neck cotton t-shirt available in multiple colors.",
+      "status": true
+    },
+    {
+      "id": "204",
+      "name": "Formal T-shire Trousers",
+      "category": "T-Shirts",
+      "originalPrice": 1999,
+      "offerPrice": 1399,
+      "price": 1399,
+      "discount": "30%",
+      "image": "http://localhost:5173/public/pant-5.jpg",
+      "description": "Elegant formal trousers with perfect tailoring for office wear.",
+      "status": true
+    },
+    {
+      "id": "205",
+      "name": "side bag",
+      "category": "Accessories",
+      "originalPrice": 1499,
+      "offerPrice": 899,
+      "price": "199",
+      "discount": "40%",
+      "image": "http://localhost:5173/public/pant-6.jpg",
+      "description": "Genuine leather wallet with multiple compartments.",
+      "status": false
+    },
+    {
+      "id": "206",
+      "name": "Formal Pants",
+      "category": "Trousers",
+      "originalPrice": 1799,
+      "offerPrice": 1199,
+      "price": 1199,
+      "discount": "33%",
+      "image": "http://localhost:5173/public/pant-7.jpg",
+      "description": "Warm checked flannel shirt, ideal for casual outings.",
+      "status": true
+    },
+    {
+      "id": "207",
+      "name": "Bomber Jacket",
+      "category": "Trousers",
+      "originalPrice": 3499,
+      "offerPrice": 2499,
+      "price": 2499,
+      "discount": "29%",
+      "image": "http://localhost:5173/public/pant-8.jpg",
+      "description": "Trendy bomber jacket with lightweight fabric.",
+      "status": true
+    },
+    {
+      "id": "d18c",
+      "name": "heyTex pants",
+      "description": "good quality cargo pants",
+      "price": "999",
+      "category": "",
+      "image": "http://localhost:5173/public/pant-7.jpg",
+      "status": true
+    },
+    {
+      "id": "4e16",
+      "name": "aaa",
+      "description": "awqdwd",
+      "price": "12",
+      "category": "",
+      "image": "http://localhost:5173/public/casual-8.jpg"
+    }
+  ]
+}

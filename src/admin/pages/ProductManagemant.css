@@ -1,0 +1,128 @@
+
+.icon, .edit-image {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    vertical-align: middle;
+    border-radius: 5px;
+}
+.list-container {
+    border: 2px solid rgb(195, 183, 183);
+    margin: 1rem;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.list-container ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.list-container h6 {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+}
+.list-container button {
+    padding: 5px 10px;
+    font-size: 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.list-container button:first-of-type {
+    background-color: #4caf50;
+    color: white;
+}
+
+.list-container button:last-of-type {
+    background-color: #f44336; 
+    color: white;
+}
+.edit-form ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border: 2px solid #ccc;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #fff;
+}
+
+.edit-form input {
+    width: 100px;
+    padding: 5px;
+    font-size: 14px;
+    margin: 0 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.edit-form button {
+    padding: 5px 10px;
+    font-size: 14px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.edit-form button:first-of-type {
+    background-color: #4caf50;
+    color: white;
+}
+
+.edit-form button:last-of-type {
+    background-color: #f44336;
+    color: white;
+}
+.category-bar {
+  margin: 2rem 1rem;
+  text-align: center;
+}
+
+.category-bar h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.category-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.8rem;
+}
+
+.category-btn {
+  padding: 0.5rem 1.2rem;
+  border: none;
+  background: #f0f0f0;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.category-btn:hover {
+  background: #ffc107;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.category-btn.active {
+  background: #ff9800;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+
